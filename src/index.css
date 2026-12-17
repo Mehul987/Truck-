@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --tk-navy: #0B2A4A;
+    --tk-amber: #F59E0B;
+    --tk-bg: #F5F7FA;
+    --tk-card: #FFFFFF;
+    --tk-text: #111827;
+    --tk-muted: #6B7280;
+    --tk-success: #16A34A;
+    --tk-danger: #DC2626;
+    --tk-warning: #EA580C;
+    --tk-info: #2563EB;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif;
+    background-color: var(--tk-bg);
+    color: var(--tk-text);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}

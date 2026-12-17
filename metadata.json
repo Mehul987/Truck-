@@ -1,0 +1,6 @@
+{
+  "name": "TruckKhata — Fleet, Trip & Transport Khata",
+  "description": "Complete Indian fleet, trip, diesel, maintenance, driver payroll, bilty/GST invoicing, and transport khata accounting platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
